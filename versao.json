@@ -1,19 +1,25 @@
 {
- "versao": "1.0.3",
+ "versao": "1.0.4",
  "novidades": [
-  "Atualização automática: o jogo procura versão nova toda vez que abre",
-  "Whizzbanger com o som próprio"
+  "Arma nova: Cartola. Um arremesso só, e quem leva larga a arma e vem deslizando até você",
+  "A versão dos mods aparece no lobby",
+  "Menu F2 em duas abas, com todas as armas cabendo na tela"
  ],
  "arquivos": [
   {
    "caminho": "CustomGuns/CustomGuns.dll",
-   "sha256": "12e6889a50376ff607e8760b864e78491cf8d0b003b2ddc0b20d3279fab6ed9c",
-   "tamanho": 5299712
+   "sha256": "a91b9d35ca51dbc1608fcdfcaa8c4661db55bb5627de1275c8af548b81faf6a7",
+   "tamanho": 5355520
   },
   {
    "caminho": "CustomGuns/barret.wav",
    "sha256": "79e71abf1c0369ec06175bd4d312d16c43842cc4fae886161e13e48ebd857eb5",
    "tamanho": 240812
+  },
+  {
+   "caminho": "CustomGuns/cartola.wav",
+   "sha256": "a2034c43e9549253344b594c9b8d4c956e705477d0568c7d51569f1b879cdd3b",
+   "tamanho": 677932
   },
   {
    "caminho": "CustomGuns/hack_sirene.wav",
@@ -187,7 +193,7 @@
   },
   {
    "caminho": "Atualizador/versao.txt",
-   "sha256": "20d2cb096d1ab41a4140246d12f07bf6b8cb743fd48122b72532c03d44c5c14a",
+   "sha256": "aea5adbef574785273c4f39c1b7687cf801993e0cb6bf6781a41689e4edbb20c",
    "tamanho": 5
   }
  ]
