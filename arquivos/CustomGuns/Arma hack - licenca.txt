@@ -1,0 +1,6 @@
+"Water Gun", de Dr.Livsi (Dr.Livsi92)
+https://sketchfab.com/3d-models/water-gun-667e204cd96c46938afb7035c3b05e11
+Licença: Creative Commons Atribuição 4.0 (CC BY 4.0) - https://creativecommons.org/licenses/by/4.0/
+Alterações: tamanho e textura menor.
+
+Voz do hack_sirene.wav: gerada com o Flite, da Carnegie Mellon University (http://cmuflite.org). A sirene foi feita por nós.

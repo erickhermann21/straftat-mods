@@ -1,0 +1,194 @@
+{
+ "versao": "1.0.3",
+ "novidades": [
+  "Atualização automática: o jogo procura versão nova toda vez que abre",
+  "Whizzbanger com o som próprio"
+ ],
+ "arquivos": [
+  {
+   "caminho": "CustomGuns/CustomGuns.dll",
+   "sha256": "12e6889a50376ff607e8760b864e78491cf8d0b003b2ddc0b20d3279fab6ed9c",
+   "tamanho": 5299712
+  },
+  {
+   "caminho": "CustomGuns/barret.wav",
+   "sha256": "79e71abf1c0369ec06175bd4d312d16c43842cc4fae886161e13e48ebd857eb5",
+   "tamanho": 240812
+  },
+  {
+   "caminho": "CustomGuns/hack_sirene.wav",
+   "sha256": "b9280d6efe19e9483032f9741308053a1d674ea00790f5724f5f09192bf85e04",
+   "tamanho": 573344
+  },
+  {
+   "caminho": "CustomGuns/cruz_absolvo.wav",
+   "sha256": "67b9a9d7dab3d0a49d0ba38af69f7aef8eb41a56417cd1c41da645fc3cff6df0",
+   "tamanho": 142928
+  },
+  {
+   "caminho": "CustomGuns/cruz_tiro.wav",
+   "sha256": "0c9e6b03adb33d62f0b84487215856e8945f5949c2342c818c5f8d58c466d4a5",
+   "tamanho": 151748
+  },
+  {
+   "caminho": "CustomGuns/cruz_perdoado.wav",
+   "sha256": "faa2cba49f8de99c71d24690e3d2d45cd196125e2c840fcfad6c4ce9aafaec0e",
+   "tamanho": 104120
+  },
+  {
+   "caminho": "CustomGuns/cruz_fah.wav",
+   "sha256": "d765dc1e618f1b61901b23a26d6c99deeff6c6209e04fde5bc922cc480dde8d4",
+   "tamanho": 157912
+  },
+  {
+   "caminho": "CustomGuns/Arma hack - licenca.txt",
+   "sha256": "0ae8ce4370bd5feaaeabe3738c23b11c8e537491a32a7372c742c0f96790e75b",
+   "tamanho": 382
+  },
+  {
+   "caminho": "CustomGuns/CheyTac M200 - licenca.txt",
+   "sha256": "197585fb0766e0b93d7f642f3a742ce499e8558baef32df647d71573bed546bf",
+   "tamanho": 438
+  },
+  {
+   "caminho": "CustomGuns/Cruz - licenca.txt",
+   "sha256": "41ca99c7ca052eb0341c95f0e7703ce2f171aab15695ca180d711e82abab1a00",
+   "tamanho": 244
+  },
+  {
+   "caminho": "CustomGuns/Escudo - licenca.txt",
+   "sha256": "e70b13221ef51199c0c3a0db221f677206801e365878ac6956e2263e58aa8778",
+   "tamanho": 291
+  },
+  {
+   "caminho": "CustomGuns/Latinha - licenca.txt",
+   "sha256": "a0b4f1a1a4ae2bbdd1aad5b8c21a7f838eebef9eacdc484c59351d7dd45f92f8",
+   "tamanho": 404
+  },
+  {
+   "caminho": "CustomGuns/Marreta - licenca.txt",
+   "sha256": "b008c204a96e82e3dc104e5fd05f4eff9b60beb2af8a38527b79cd1782b9c844",
+   "tamanho": 288
+  },
+  {
+   "caminho": "CustomGuns/Pederneira - licenca.txt",
+   "sha256": "8b91a8e6b1e99250ff26c195a88b37215bb8cbe7bb3a3c098e73832e5cf826c8",
+   "tamanho": 293
+  },
+  {
+   "caminho": "CustomGuns/Whizzbanger - licenca.txt",
+   "sha256": "78c138c3d07cd15d189fab01babfd3a77438ca8c55ad7f2eba188f0b2df87bc4",
+   "tamanho": 327
+  },
+  {
+   "caminho": "CabecaDeCavalo/CabecaDeCavalo.dll",
+   "sha256": "93b88961e60a98e8aa8de16579a54202a72ea80a687b68816f1c32e1cd69577e",
+   "tamanho": 98816
+  },
+  {
+   "caminho": "CapaceteAltyn/CapaceteAltyn.dll",
+   "sha256": "86bf4418f434f87d40065add9849a70f827284e5600b3c6a3aa68d0edcf35105",
+   "tamanho": 755200
+  },
+  {
+   "caminho": "MuitosCosmeticos/MuitosCosmeticos.dll",
+   "sha256": "bee1d1e9209ecf5169b4be4f14bb0e71b5228bc1062dce128241f5b7f56744e5",
+   "tamanho": 19968
+  },
+  {
+   "caminho": "VisualBlindado/VisualBlindado.dll",
+   "sha256": "6fffcc5d6bcaca8f1a8a79a4c134cf8d689cbe00b3bc4469bf9a72fe1235b58e",
+   "tamanho": 13987840
+  },
+  {
+   "caminho": "VisualBlindado/Cabelo rosa - licenca.txt",
+   "sha256": "586ebba4a236d0bebb3552a556de9b4d3178367339555f80fb97d1b6c13de90e",
+   "tamanho": 360
+  },
+  {
+   "caminho": "VisualBlindado/Chapeu de helice - licenca.txt",
+   "sha256": "5af7a16b3c32d2f94446be3fd5be194a43843ea11afa4b47141814e4555a7ea6",
+   "tamanho": 283
+  },
+  {
+   "caminho": "VisualBlindado/JPC - licenca.txt",
+   "sha256": "dd8bc75d4208436e78208932f8f34f45378895a55be67ff1f82b031a650027df",
+   "tamanho": 366
+  },
+  {
+   "caminho": "VisualBlindado/Mascara - licenca.txt",
+   "sha256": "89f3a1dcfd27f4e3a94d5c58d749becc141e3031effbccb7ceb57b40701c467f",
+   "tamanho": 320
+  },
+  {
+   "caminho": "VisualBlindado/Mochila - licenca.txt",
+   "sha256": "f81787d89be06299725b2c88e43d882a56ffe8aba383d95d25291f00f21e82d8",
+   "tamanho": 343
+  },
+  {
+   "caminho": "VisualBlindado/Oculos - licenca.txt",
+   "sha256": "c4c63797a0285237242d490dc2e378dc4ee0083a4af2c3524a514f915189d174",
+   "tamanho": 324
+  },
+  {
+   "caminho": "VisualBlindado/Radinho - licenca.txt",
+   "sha256": "0be66012f47d74366c1a36ec9e2f811aecece48230333e20244d93bc5b0b1a8f",
+   "tamanho": 263
+  },
+  {
+   "caminho": "DeslizeSemEspera/DeslizeSemEspera.dll",
+   "sha256": "358f7fcc1d648c4c8766b7e456ca104baca6060a9983295c82bc86cd80920eec",
+   "tamanho": 26624
+  },
+  {
+   "caminho": "JogarSozinho/JogarSozinho.dll",
+   "sha256": "ca0403402141483718f295acfbbe6f54de8a08b834c28cf4cb2012eaa24447d7",
+   "tamanho": 6656
+  },
+  {
+   "caminho": "MapaObj/MapaObj.dll",
+   "sha256": "f1d32846e20725785371bb588c4ed554d15ffbf97da20cf55422cc80753ed52d",
+   "tamanho": 99328
+  },
+  {
+   "caminho": "MapaObj/Custom Levels Reborn - licenca.txt",
+   "sha256": "22ff483f2213091a1c89fbb0337533f89ef7612283cbb1a7a0b79a9bd9f9d7e8",
+   "tamanho": 1061
+  },
+  {
+   "caminho": "MapaObj/SharpCompress - licenca.txt",
+   "sha256": "35d6f8458989dfcacd1efbfbf274f8adf3ac3e88ad54cfb20701b8adc361897e",
+   "tamanho": 1168
+  },
+  {
+   "caminho": "MiraFov/MiraFov.dll",
+   "sha256": "d91a4da92b637e29366f8020e0848a2ef35a01718c5c568485cbee3b026e8e7e",
+   "tamanho": 20992
+  },
+  {
+   "caminho": "RankingAmigos/RankingAmigos.dll",
+   "sha256": "c89683488ee7a1313c84cc6c2915c73f3b9afa188c81f72cb0b079c3f3aadf00",
+   "tamanho": 558592
+  },
+  {
+   "caminho": "TerceiraPessoa/TerceiraPessoa.dll",
+   "sha256": "a16a2e83824923e5e542bef405bba540b1828c0ad407282d45d11a8d9ebf4d2b",
+   "tamanho": 20480
+  },
+  {
+   "caminho": "TrickshotKillcam/TrickshotKillcam.dll",
+   "sha256": "e414a0ea8e3b2a24538d1d86d8157383427145113c65985b666d6e80c9bd93d2",
+   "tamanho": 50176
+  },
+  {
+   "caminho": "Atualizador/Atualizador.dll",
+   "sha256": "6e2cea308ca1144d2dab87539c14aaad679b4139cedba55d476cd7d5eb9d9ba1",
+   "tamanho": 17920
+  },
+  {
+   "caminho": "Atualizador/versao.txt",
+   "sha256": "20d2cb096d1ab41a4140246d12f07bf6b8cb743fd48122b72532c03d44c5c14a",
+   "tamanho": 5
+  }
+ ]
+}

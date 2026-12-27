@@ -1,0 +1,6 @@
+﻿"Cheytac M200 (Intervention)", de Pieter Ferreira (Badboy17Aiden)
+https://sketchfab.com/3d-models/cheytac-m200-intervention-dfde6306e962448fa93a95b1205367cd
+Licença: Creative Commons Attribution 4.0 (CC BY 4.0) - https://creativecommons.org/licenses/by/4.0/
+Alterações: malha refeita a partir das medidas do original, com 3.648 triângulos, sem texturas.
+
+Letra dos pontos: fonte Michroma, licença SIL Open Font License 1.1.
