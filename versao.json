@@ -1,15 +1,15 @@
 {
- "versao": "1.0.7",
+ "versao": "1.0.8",
  "novidades": [
-  "A bolha do tubarão vira a boca e morde quem está preso nela",
-  "Corrigido: às vezes não dava para entrar na sala mesmo com os mods iguais",
-  "Quando não der para entrar, o jogo mostra o motivo"
+  "Aviso de atualização com a cara do modpack",
+  "Ao abrir o jogo aparece a versão do modpack",
+  "Mordida do tubarão no estilo do jogo"
  ],
  "arquivos": [
   {
    "caminho": "CustomGuns/CustomGuns.dll",
-   "sha256": "61592d73d54e9d594b4fddcb7368475c9db8c65f17d5a44277cf5d3b89b73a5e",
-   "tamanho": 6645248
+   "sha256": "08f23f94f5c3cbb34f8e1a625199980862cbe62fdeb821a1798353638108c149",
+   "tamanho": 5759488
   },
   {
    "caminho": "CustomGuns/barret.wav",
@@ -198,12 +198,12 @@
   },
   {
    "caminho": "Atualizador/Atualizador.dll",
-   "sha256": "6e2cea308ca1144d2dab87539c14aaad679b4139cedba55d476cd7d5eb9d9ba1",
-   "tamanho": 17920
+   "sha256": "266227a08a724e6a5f8a33cef81a43a7070d73018e7b52ee699f26c0e238ba36",
+   "tamanho": 74240
   },
   {
    "caminho": "Atualizador/versao.txt",
-   "sha256": "e9f981f1154c92381d63b653cfbfc79be92c3f6cc95e0915a5e5c19f3924ca58",
+   "sha256": "a61552bd969df8ea8acbc43ca7288cbb4d5d38365a610c8021a427e26a51851d",
    "tamanho": 5
   }
  ]
