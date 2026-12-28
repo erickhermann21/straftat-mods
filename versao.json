@@ -1,16 +1,20 @@
 {
- "versao": "1.0.5",
+ "versao": "1.0.6",
  "novidades": [
-  "Kill cam mostra a arma de quem matou",
-  "Troca-troca equipa a arma que o outro segurava",
-  "Cruz com laser mais grosso, acerta mais fácil",
-  "Aviãozinho mata em 4 acertos"
+  "Tubarão de bolha morde no botão direito: NHAC!",
+  "Bolha não protege mais de tiro",
+  "Troca-troca passa a arma direto para a mão",
+  "Provocação nova na tecla 1",
+  "Vídeo do 360 só em morte com a CheyTac",
+  "Flash Bang cega por 6 segundos",
+  "Whizzbanger dispara em 1 segundo",
+  "Arma do soluço tira 20 de vida"
  ],
  "arquivos": [
   {
    "caminho": "CustomGuns/CustomGuns.dll",
-   "sha256": "e1cf9a19183ba8deb06edecb9f131e3e198cc027b7ffc75dffd66e3cc506cda3",
-   "tamanho": 5357056
+   "sha256": "d88edff81133d587e7009311d21bba815d2804a8b13d60295010814cca883e26",
+   "tamanho": 6523392
   },
   {
    "caminho": "CustomGuns/barret.wav",
@@ -21,6 +25,16 @@
    "caminho": "CustomGuns/cartola.wav",
    "sha256": "a2034c43e9549253344b594c9b8d4c956e705477d0568c7d51569f1b879cdd3b",
    "tamanho": 677932
+  },
+  {
+   "caminho": "CustomGuns/nhac.wav",
+   "sha256": "1e2d74df64d66516a2db54f3d8b9e69b83a27072ee8670fe64a9febc66c6bc6e",
+   "tamanho": 63548
+  },
+  {
+   "caminho": "CustomGuns/taunt_1.wav",
+   "sha256": "41f74999032df5394cb2291045b86fb28aba4fc9378d39b001bf2ffacf683327",
+   "tamanho": 79798
   },
   {
    "caminho": "CustomGuns/hack_sirene.wav",
@@ -184,7 +198,7 @@
   },
   {
    "caminho": "TrickshotKillcam/TrickshotKillcam.dll",
-   "sha256": "4e03fdbfb5944c3e694368712f42ef458830f46ffcdacef42a28e5232ac38ca1",
+   "sha256": "e0039edda18ca7e96753e8863ff5d0d5332f0c38fd392a11cde5df7ab6c897a8",
    "tamanho": 52736
   },
   {
@@ -194,7 +208,7 @@
   },
   {
    "caminho": "Atualizador/versao.txt",
-   "sha256": "9d713f12979d62879250bc0a2035e3ef57315ac4251e85019d21c75ed7269720",
+   "sha256": "e1cb79b8bbad0d3924995d2e16971fe3440ce2464d59d88604925c0d6b0b6c5d",
    "tamanho": 5
   }
  ]
