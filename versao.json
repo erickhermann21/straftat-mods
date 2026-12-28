@@ -1,14 +1,13 @@
 {
- "versao": "1.0.8",
+ "versao": "1.0.9",
  "novidades": [
-  "Aviso de atualização com a cara do modpack",
-  "Ao abrir o jogo aparece a versão do modpack",
-  "Mordida do tubarão no estilo do jogo"
+  "Itens secretos novos: quem achou o segredo do lobby já tem",
+  "Colete bege agora é o colete Morte"
  ],
  "arquivos": [
   {
    "caminho": "CustomGuns/CustomGuns.dll",
-   "sha256": "08f23f94f5c3cbb34f8e1a625199980862cbe62fdeb821a1798353638108c149",
+   "sha256": "0a71bee4a7ad10011f37e57f7f95094038d39b555444eb8f88ad2f1d455f780c",
    "tamanho": 5759488
   },
   {
@@ -113,8 +112,8 @@
   },
   {
    "caminho": "VisualBlindado/VisualBlindado.dll",
-   "sha256": "6fffcc5d6bcaca8f1a8a79a4c134cf8d689cbe00b3bc4469bf9a72fe1235b58e",
-   "tamanho": 13987840
+   "sha256": "131747d2d843d824336b28144725ae2cc32393455fbd4ba9f67f1dfedd35a617",
+   "tamanho": 17338368
   },
   {
    "caminho": "VisualBlindado/Cabelo rosa - licenca.txt",
@@ -203,7 +202,7 @@
   },
   {
    "caminho": "Atualizador/versao.txt",
-   "sha256": "a61552bd969df8ea8acbc43ca7288cbb4d5d38365a610c8021a427e26a51851d",
+   "sha256": "d6f917c484e6a48fcf8b90ef09cde0286c3d86e5dead48b42faf0dae94fb2df5",
    "tamanho": 5
   }
  ]
