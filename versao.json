@@ -1,20 +1,15 @@
 {
- "versao": "1.0.6",
+ "versao": "1.0.7",
  "novidades": [
-  "Tubarão de bolha morde no botão direito: NHAC!",
-  "Bolha não protege mais de tiro",
-  "Troca-troca passa a arma direto para a mão",
-  "Provocação nova na tecla 1",
-  "Vídeo do 360 só em morte com a CheyTac",
-  "Flash Bang cega por 6 segundos",
-  "Whizzbanger dispara em 1 segundo",
-  "Arma do soluço tira 20 de vida"
+  "A bolha do tubarão vira a boca e morde quem está preso nela",
+  "Corrigido: às vezes não dava para entrar na sala mesmo com os mods iguais",
+  "Quando não der para entrar, o jogo mostra o motivo"
  ],
  "arquivos": [
   {
    "caminho": "CustomGuns/CustomGuns.dll",
-   "sha256": "d88edff81133d587e7009311d21bba815d2804a8b13d60295010814cca883e26",
-   "tamanho": 6523392
+   "sha256": "61592d73d54e9d594b4fddcb7368475c9db8c65f17d5a44277cf5d3b89b73a5e",
+   "tamanho": 6645248
   },
   {
    "caminho": "CustomGuns/barret.wav",
@@ -208,7 +203,7 @@
   },
   {
    "caminho": "Atualizador/versao.txt",
-   "sha256": "e1cb79b8bbad0d3924995d2e16971fe3440ce2464d59d88604925c0d6b0b6c5d",
+   "sha256": "e9f981f1154c92381d63b653cfbfc79be92c3f6cc95e0915a5e5c19f3924ca58",
    "tamanho": 5
   }
  ]
