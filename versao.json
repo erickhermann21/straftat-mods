@@ -1,15 +1,16 @@
 {
- "versao": "1.0.4",
+ "versao": "1.0.5",
  "novidades": [
-  "Arma nova: Cartola. Um arremesso só, e quem leva larga a arma e vem deslizando até você",
-  "A versão dos mods aparece no lobby",
-  "Menu F2 em duas abas, com todas as armas cabendo na tela"
+  "Kill cam mostra a arma de quem matou",
+  "Troca-troca equipa a arma que o outro segurava",
+  "Cruz com laser mais grosso, acerta mais fácil",
+  "Aviãozinho mata em 4 acertos"
  ],
  "arquivos": [
   {
    "caminho": "CustomGuns/CustomGuns.dll",
-   "sha256": "a91b9d35ca51dbc1608fcdfcaa8c4661db55bb5627de1275c8af548b81faf6a7",
-   "tamanho": 5355520
+   "sha256": "e1cf9a19183ba8deb06edecb9f131e3e198cc027b7ffc75dffd66e3cc506cda3",
+   "tamanho": 5357056
   },
   {
    "caminho": "CustomGuns/barret.wav",
@@ -183,8 +184,8 @@
   },
   {
    "caminho": "TrickshotKillcam/TrickshotKillcam.dll",
-   "sha256": "e414a0ea8e3b2a24538d1d86d8157383427145113c65985b666d6e80c9bd93d2",
-   "tamanho": 50176
+   "sha256": "4e03fdbfb5944c3e694368712f42ef458830f46ffcdacef42a28e5232ac38ca1",
+   "tamanho": 52736
   },
   {
    "caminho": "Atualizador/Atualizador.dll",
@@ -193,7 +194,7 @@
   },
   {
    "caminho": "Atualizador/versao.txt",
-   "sha256": "aea5adbef574785273c4f39c1b7687cf801993e0cb6bf6781a41689e4edbb20c",
+   "sha256": "9d713f12979d62879250bc0a2035e3ef57315ac4251e85019d21c75ed7269720",
    "tamanho": 5
   }
  ]
