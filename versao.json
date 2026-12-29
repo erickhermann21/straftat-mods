@@ -1,18 +1,14 @@
 {
- "versao": "1.0.10",
+ "versao": "1.0.11",
  "novidades": [
-  "Cinco cigarros novos: baseado, palheiro, cachimbo, vape e três de uma vez",
-  "Óculos em 7 cores novas: clique na seta do item para abrir",
-  "F3 e emote 9 corrigidos para quem acabou de entrar",
-  "Cartola agora dura 2,5 segundos",
-  "Marreta de brinquedo: levanta na metade do tempo",
-  "A abertura avisa se faltar algo. Taunts 2, 3 e 4: rode o instalador do zip"
+  "Taunts 3 e 4 e o som do flash do escudo agora chegam pela atualização",
+  "O taunt 2 ainda vem só no instalador do zip"
  ],
  "arquivos": [
   {
    "caminho": "CustomGuns/CustomGuns.dll",
-   "sha256": "0f3d72fffe60b28030cbfb372b42e5b5a2051a0289fa87fa93b6812a634996ef",
-   "tamanho": 5761024
+   "sha256": "94b145b782b8a1f41984e4a19e5f1a2d211486cab6063743b7664d1353bc6dda",
+   "tamanho": 5760512
   },
   {
    "caminho": "CustomGuns/barret.wav",
@@ -33,6 +29,21 @@
    "caminho": "CustomGuns/taunt_1.wav",
    "sha256": "41f74999032df5394cb2291045b86fb28aba4fc9378d39b001bf2ffacf683327",
    "tamanho": 79798
+  },
+  {
+   "caminho": "CustomGuns/taunt_3.wav",
+   "sha256": "22b1da6188c335c7504b8186d724d1634e25f8dad4392eff96afa6972b4a79a6",
+   "tamanho": 47010
+  },
+  {
+   "caminho": "CustomGuns/taunt_4.wav",
+   "sha256": "c752d2fa4dd6e6edb667f0b9e7fb560059786e8941982d915e7f6ff7c730f78a",
+   "tamanho": 18390
+  },
+  {
+   "caminho": "CustomGuns/escudo_flash.wav",
+   "sha256": "f69eb6e390f033715266980fd27a31025942fcd8c8069f84971a532797844f6f",
+   "tamanho": 53276
   },
   {
    "caminho": "CustomGuns/hack_sirene.wav",
@@ -206,7 +217,7 @@
   },
   {
    "caminho": "Atualizador/versao.txt",
-   "sha256": "aeff856af84f6fd019532674cd9e77aaa9865ccff9f4a412c408323a66753168",
+   "sha256": "b69dacb21950a555c32812ef66ec2153e340ed5f0e4b022b3023005688907b6b",
    "tamanho": 6
   }
  ]
