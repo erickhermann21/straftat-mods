@@ -1,14 +1,18 @@
 {
- "versao": "1.0.11",
+ "versao": "1.0.12",
  "novidades": [
-  "Taunts 3 e 4 e o som do flash do escudo agora chegam pela atualização",
-  "O taunt 2 ainda vem só no instalador do zip"
+  "Arma nova: Adaga, com clone e invisibilidade",
+  "Arma nova: Spell book, com bolas de fogo que quicam",
+  "Kill cam nova, na visão real de quem matou",
+  "Frases próprias no killfeed para cada arma",
+  "Escudo: segurar o esquerdo dá uma investida",
+  "Marreta: segurar o esquerdo carrega o golpe"
  ],
  "arquivos": [
   {
    "caminho": "CustomGuns/CustomGuns.dll",
-   "sha256": "94b145b782b8a1f41984e4a19e5f1a2d211486cab6063743b7664d1353bc6dda",
-   "tamanho": 5760512
+   "sha256": "b587f9cb48c11c38db746ab7515942251d1a434512821ad7a0bc1b6208ae7d21",
+   "tamanho": 6643712
   },
   {
    "caminho": "CustomGuns/barret.wav",
@@ -44,6 +48,11 @@
    "caminho": "CustomGuns/escudo_flash.wav",
    "sha256": "f69eb6e390f033715266980fd27a31025942fcd8c8069f84971a532797844f6f",
    "tamanho": 53276
+  },
+  {
+   "caminho": "CustomGuns/grimorio_acertei.wav",
+   "sha256": "a5180231d013a6e52a9bec64849ca346124ca09d4585fabccdc806fa03ad229e",
+   "tamanho": 211882
   },
   {
    "caminho": "CustomGuns/hack_sirene.wav",
@@ -207,8 +216,8 @@
   },
   {
    "caminho": "TrickshotKillcam/TrickshotKillcam.dll",
-   "sha256": "e0039edda18ca7e96753e8863ff5d0d5332f0c38fd392a11cde5df7ab6c897a8",
-   "tamanho": 52736
+   "sha256": "9eb8ea6ab2f41fc7944b9dac7507344dab59184376d0c43ef008207a7ed6b356",
+   "tamanho": 84992
   },
   {
    "caminho": "Atualizador/Atualizador.dll",
@@ -217,7 +226,7 @@
   },
   {
    "caminho": "Atualizador/versao.txt",
-   "sha256": "b69dacb21950a555c32812ef66ec2153e340ed5f0e4b022b3023005688907b6b",
+   "sha256": "123e6d68829e78385839a990152031e31eb7f5ad51f444e9ffbf758dbde7175c",
    "tamanho": 6
   }
  ]
