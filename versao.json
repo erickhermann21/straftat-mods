@@ -1,14 +1,18 @@
 {
- "versao": "1.0.9",
+ "versao": "1.0.10",
  "novidades": [
-  "Itens secretos novos: quem achou o segredo do lobby já tem",
-  "Colete bege agora é o colete Morte"
+  "Cinco cigarros novos: baseado, palheiro, cachimbo, vape e três de uma vez",
+  "Óculos em 7 cores novas: clique na seta do item para abrir",
+  "F3 e emote 9 corrigidos para quem acabou de entrar",
+  "Cartola agora dura 2,5 segundos",
+  "Marreta de brinquedo: levanta na metade do tempo",
+  "A abertura avisa se faltar algo. Taunts 2, 3 e 4: rode o instalador do zip"
  ],
  "arquivos": [
   {
    "caminho": "CustomGuns/CustomGuns.dll",
-   "sha256": "0a71bee4a7ad10011f37e57f7f95094038d39b555444eb8f88ad2f1d455f780c",
-   "tamanho": 5759488
+   "sha256": "0f3d72fffe60b28030cbfb372b42e5b5a2051a0289fa87fa93b6812a634996ef",
+   "tamanho": 5761024
   },
   {
    "caminho": "CustomGuns/barret.wav",
@@ -17,8 +21,8 @@
   },
   {
    "caminho": "CustomGuns/cartola.wav",
-   "sha256": "a2034c43e9549253344b594c9b8d4c956e705477d0568c7d51569f1b879cdd3b",
-   "tamanho": 677932
+   "sha256": "73757bd2d32972143da95492b157375ca9d0d768f97cd3fceff93ef7ebaf84fa",
+   "tamanho": 220544
   },
   {
    "caminho": "CustomGuns/nhac.wav",
@@ -112,8 +116,8 @@
   },
   {
    "caminho": "VisualBlindado/VisualBlindado.dll",
-   "sha256": "131747d2d843d824336b28144725ae2cc32393455fbd4ba9f67f1dfedd35a617",
-   "tamanho": 17338368
+   "sha256": "b58648113a4f0b10c056bb5f7f0e85f5631e31e4991d7d01fe4a57d86688aabc",
+   "tamanho": 17792512
   },
   {
    "caminho": "VisualBlindado/Cabelo rosa - licenca.txt",
@@ -177,13 +181,13 @@
   },
   {
    "caminho": "MiraFov/MiraFov.dll",
-   "sha256": "d91a4da92b637e29366f8020e0848a2ef35a01718c5c568485cbee3b026e8e7e",
-   "tamanho": 20992
+   "sha256": "c577cfb1fbdc200ac5b267d6d49f9a7a0dba6f69e6e400d7955d221f1d47378b",
+   "tamanho": 21504
   },
   {
    "caminho": "RankingAmigos/RankingAmigos.dll",
-   "sha256": "c89683488ee7a1313c84cc6c2915c73f3b9afa188c81f72cb0b079c3f3aadf00",
-   "tamanho": 558592
+   "sha256": "6b7261d13b19b5d6c99803c1d1d0c3798b6196d609f95900255692974d6c4342",
+   "tamanho": 562688
   },
   {
    "caminho": "TerceiraPessoa/TerceiraPessoa.dll",
@@ -202,8 +206,8 @@
   },
   {
    "caminho": "Atualizador/versao.txt",
-   "sha256": "d6f917c484e6a48fcf8b90ef09cde0286c3d86e5dead48b42faf0dae94fb2df5",
-   "tamanho": 5
+   "sha256": "aeff856af84f6fd019532674cd9e77aaa9865ccff9f4a412c408323a66753168",
+   "tamanho": 6
   }
  ]
 }
