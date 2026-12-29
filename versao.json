@@ -1,18 +1,15 @@
 {
- "versao": "1.0.12",
+ "versao": "1.0.13",
  "novidades": [
-  "Arma nova: Adaga, com clone e invisibilidade",
-  "Arma nova: Spell book, com bolas de fogo que quicam",
-  "Kill cam nova, na visão real de quem matou",
-  "Frases próprias no killfeed para cada arma",
-  "Escudo: segurar o esquerdo dá uma investida",
-  "Marreta: segurar o esquerdo carrega o golpe"
+  "Adaga: modelo novo e pegada corrigida",
+  "Adaga: o clone agora anda de verdade",
+  "Spell book: o fogo aparece na mão"
  ],
  "arquivos": [
   {
    "caminho": "CustomGuns/CustomGuns.dll",
-   "sha256": "b587f9cb48c11c38db746ab7515942251d1a434512821ad7a0bc1b6208ae7d21",
-   "tamanho": 6643712
+   "sha256": "76aa51175bc2edbda6c39f4588093b210324cbf237edcaa683f6ac549cdfa956",
+   "tamanho": 6843904
   },
   {
    "caminho": "CustomGuns/barret.wav",
@@ -226,7 +223,7 @@
   },
   {
    "caminho": "Atualizador/versao.txt",
-   "sha256": "123e6d68829e78385839a990152031e31eb7f5ad51f444e9ffbf758dbde7175c",
+   "sha256": "c48e6e8e49a7201f328a87456445464807aaa2ea2826ea6aa0aa64dcb504d540",
    "tamanho": 6
   }
  ]
