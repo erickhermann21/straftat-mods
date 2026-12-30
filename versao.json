@@ -1,15 +1,15 @@
 {
- "versao": "1.0.13",
+ "versao": "1.0.14",
  "novidades": [
-  "Adaga: modelo novo e pegada corrigida",
-  "Adaga: o clone agora anda de verdade",
-  "Spell book: o fogo aparece na mão"
+  "Modo festa: 12 provas para jogar com os amigos, ligado pelo host no lobby",
+  "No Modo festa, quem morre vira Agiota e atrapalha quem ficou",
+  "O Modo festa não conta para o ranking"
  ],
  "arquivos": [
   {
    "caminho": "CustomGuns/CustomGuns.dll",
-   "sha256": "76aa51175bc2edbda6c39f4588093b210324cbf237edcaa683f6ac549cdfa956",
-   "tamanho": 6843904
+   "sha256": "8945d6a812670d16277e1adf709dda7a17d4c89f4ead129643789312327d9924",
+   "tamanho": 9969152
   },
   {
    "caminho": "CustomGuns/barret.wav",
@@ -133,8 +133,8 @@
   },
   {
    "caminho": "VisualBlindado/VisualBlindado.dll",
-   "sha256": "b58648113a4f0b10c056bb5f7f0e85f5631e31e4991d7d01fe4a57d86688aabc",
-   "tamanho": 17792512
+   "sha256": "f4cd4f0642dc09536a59458848fce4f1a94eb6037508a58af08e828dc0cbb676",
+   "tamanho": 17910272
   },
   {
    "caminho": "VisualBlindado/Cabelo rosa - licenca.txt",
@@ -203,7 +203,7 @@
   },
   {
    "caminho": "RankingAmigos/RankingAmigos.dll",
-   "sha256": "6b7261d13b19b5d6c99803c1d1d0c3798b6196d609f95900255692974d6c4342",
+   "sha256": "f9e80dfaf7ad2ef190ccb9c87c37fa653729a3535cc15624638eb646509fba9a",
    "tamanho": 562688
   },
   {
@@ -223,7 +223,7 @@
   },
   {
    "caminho": "Atualizador/versao.txt",
-   "sha256": "c48e6e8e49a7201f328a87456445464807aaa2ea2826ea6aa0aa64dcb504d540",
+   "sha256": "4da7c078da68921aff035847e3c2483c31811bd40124cc8bc029654d58960c29",
    "tamanho": 6
   }
  ]
