@@ -1,16 +1,14 @@
 {
- "versao": "1.0.15",
+ "versao": "1.0.16",
  "novidades": [
-  "Modo festa funciona sozinho, contra dummies, e o botão dele saiu de cima do outro",
-  "Dummy de treino no F2 para testar as armas",
-  "Desentupidor: segure o direito para conduzir a pessoa, e olhe para trás para jogar longe",
-  "Marreta de brinquedo voltou ao golpe de antes"
+  "Modo festa: empurrão, trem, carros, fios e o resto voltam a funcionar",
+  "Esteira do Lixão: não dá mais para pular nem abaixar"
  ],
  "arquivos": [
   {
    "caminho": "CustomGuns/CustomGuns.dll",
-   "sha256": "215a5ca0640f7fb4a793c91241a86856102c8031ad8c3b4470ef95451659c297",
-   "tamanho": 9998848
+   "sha256": "b1daec0e4ccdde3e8b4a1b9231c6cdc761262bbda9f649dd381f36e3a0fcdd83",
+   "tamanho": 9999872
   },
   {
    "caminho": "CustomGuns/barret.wav",
@@ -224,7 +222,7 @@
   },
   {
    "caminho": "Atualizador/versao.txt",
-   "sha256": "c646138cd87adccb736ed6b63feefec3530869669dca4c1122ba2ddbacbbcaf0",
+   "sha256": "938e60bf0e7173db40ff40b7ced3c1acee304dab0cdeed19c0e598b29ae1a8de",
    "tamanho": 6
   }
  ]
